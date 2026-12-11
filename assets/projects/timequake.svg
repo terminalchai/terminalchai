@@ -1,0 +1,12 @@
+<svg width="560" height="280" viewBox="0 0 560 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">TimeQuake project card</title><desc id="desc">Will your meetings move? Compares a schedule across IANA tz 2026a and 2026b, in the browser.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="560" y2="280" gradientUnits="userSpaceOnUse"><stop stop-color="#0A0A0F"/><stop offset="1" stop-color="#151520"/></linearGradient>
+<linearGradient id="accent" x1="390" y1="24" x2="515" y2="250" gradientUnits="userSpaceOnUse"><stop stop-color="#FB7185"/><stop offset="1" stop-color="#FB7185" stop-opacity="0"/></linearGradient></defs>
+<rect width="560" height="280" rx="24" fill="url(#bg)"/><rect x="1" y="1" width="558" height="278" rx="23" stroke="#252530"/>
+<ellipse cx="448" cy="118" rx="96" ry="86" fill="url(#accent)" fill-opacity=".8"/>
+<rect x="28" y="28" width="232" height="24" rx="12" fill="#191924" stroke="#282839"/>
+<text x="44" y="44" fill="#FDBA74" font-family="'JetBrains Mono',Consolas,monospace" font-size="12">kiroween 2026 · submitted</text>
+<text x="28" y="98" fill="#F8FAFC" font-family="'Space Grotesk','Segoe UI',sans-serif" font-size="32" font-weight="700">TimeQuake</text>
+<text x="28" y="130" fill="#CBD5E1" font-family="'Outfit','Segoe UI',sans-serif" font-size="16">Will your meetings move? Compares a schedule</text>
+<text x="28" y="153" fill="#CBD5E1" font-family="'Outfit','Segoe UI',sans-serif" font-size="16">across IANA tz 2026a and 2026b, in the browser.</text>
+<rect x="28" y="196" width="104" height="24" rx="12" fill="#14141D" stroke="#2A2A38"/><text x="40" y="212" fill="#FDBA74" font-family="'JetBrains Mono',Consolas,monospace" font-size="12">TypeScript</text><rect x="142" y="196" width="64" height="24" rx="12" fill="#14141D" stroke="#2A2A38"/><text x="154" y="212" fill="#FDBA74" font-family="'JetBrains Mono',Consolas,monospace" font-size="12">Static</text><rect x="216" y="196" width="56" height="24" rx="12" fill="#14141D" stroke="#2A2A38"/><text x="228" y="212" fill="#FDBA74" font-family="'JetBrains Mono',Consolas,monospace" font-size="12">Vite</text><rect x="282" y="196" width="40" height="24" rx="12" fill="#14141D" stroke="#2A2A38"/><text x="294" y="212" fill="#FDBA74" font-family="'JetBrains Mono',Consolas,monospace" font-size="12">CI</text></svg>

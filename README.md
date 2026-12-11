@@ -1,33 +1,47 @@
-# Terminal Chai
-
 <p align="center">
-  <img src="./assets/header.svg" alt="Terminal Chai portfolio-style banner" />
+  <img src="./assets/header.svg" alt="Terminal Chai: animated terminal banner" />
 </p>
 
 <p align="center">
-  <a href="https://terminalchai.com"><img src="https://img.shields.io/badge/Portfolio-terminalchai.com-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:terminalchai@gmail.com"><img src="https://img.shields.io/badge/Email-terminalchai%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/terminalchai"><img src="https://img.shields.io/badge/GitHub-terminalchai-0b0f19?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://x.com/Terminalchai"><img src="https://img.shields.io/badge/X-Terminalchai-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://terminalchai.com"><img src="https://img.shields.io/badge/Portfolio-terminalchai.com-F59E0B?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/terminal-chai-467625368"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://devpost.com/terminalchai"><img src="https://img.shields.io/badge/Devpost-hackathons-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost" /></a>
+  <a href="https://x.com/Terminalchai"><img src="https://img.shields.io/badge/X-@Terminalchai-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:terminalchai@gmail.com"><img src="https://img.shields.io/badge/Email-get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=terminalchai&style=flat-square&color=2563eb" alt="Profile views" />
-      <a href="https://u8views.com/github/terminalchai"><img src="https://u8views.com/api/v1/github/profiles/213856599/views/day-week-month-total-count.svg" alt="u8views profile views" /></a>
-<img src="https://img.shields.io/badge/Focus-Full--Stack%20%7C%20AI%20Systems%20%7C%20Tooling-0f172a?style=flat-square" alt="Focus" />
-  <img src="https://img.shields.io/badge/Build-React%20%7C%20TypeScript%20%7C%20Python%20%7C%20Spring%20Boot-1e293b?style=flat-square" alt="Build" />
+  <img src="https://komarev.com/ghpvc/?username=terminalchai&style=flat-square&color=F59E0B&label=profile+views" alt="Profile views" />
 </p>
 
-Senior Software Engineer building product-grade web apps, developer tooling, workflow systems, and AI-assisted platforms.
+> **Senior engineer who ships.** Product-grade web apps, developer tooling and AI-assisted systems, with the tests, CI and docs to back them up. Merged code in Plotly Dash, JupyterLab, assistant-ui and Web Awesome.
 
-I ship practical systems that hold up under real usage: sharp frontend experiences, predictable backend services, and internal tools that remove friction instead of adding it.
+## Currently
 
-## What I Build
+- Shipping hackathon entries end to end: **TimeQuake** (Kiroween 2026) and **WebSpec Graph** (Relate by Neo4j), both submitted with live demos and CI.
+- Sending scoped, tested fixes to larger open-source projects and following them through review.
+- Building around developer tooling, data workflows and AI product systems.
 
-- Full-stack product surfaces with React, TypeScript, Next.js, and modern UI systems.
-- Backend and integration-heavy services across Node.js, Python, Java, and Spring Boot.
-- AI workflow tools, prompt systems, and utility products built for actual developer use.
-- Open source fixes that are scoped well, tested properly, and reviewed against real standards.
+## Tech
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,nextjs,nodejs,angular,python,java,spring,githubactions,vite,tailwind,git&perline=14" alt="Tech stack" />
+</p>
+
+## Hackathons
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://terminalchai.github.io/timequake/"><img src="./assets/projects/timequake.svg" alt="TimeQuake project card" /></a>
+      <p align="center"><sub><a href="https://terminalchai.github.io/timequake/">Live</a> | <a href="https://github.com/terminalchai/timequake">Repo</a> | <a href="https://devpost.com/software/timequake">Devpost</a></sub></p>
+    </td>
+    <td width="50%">
+      <a href="https://terminalchai.github.io/webspec-graph/demo/"><img src="./assets/projects/webspec-graph.svg" alt="WebSpec Graph project card" /></a>
+      <p align="center"><sub><a href="https://terminalchai.github.io/webspec-graph/demo/">Demo</a> | <a href="https://github.com/terminalchai/webspec-graph">Repo</a> | <a href="https://devpost.com/software/webspec-graph">Devpost</a></sub></p>
+    </td>
+  </tr>
+</table>
 
 ## Snapshot
 
@@ -36,14 +50,14 @@ I ship practical systems that hold up under real usage: sharp frontend experienc
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=terminalchai&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=terminalchai&theme=tokyonight&hide_border=true&background=0D1117&ring=F59E0B&fire=F59E0B&currStreakLabel=F59E0B" alt="Contribution streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=terminalchai&bg_color=1a1b27&color=70a5fd&line=38bdae&point=ffffff&area=true&hide_border=true" alt="Activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=terminalchai&bg_color=0d1117&color=F59E0B&line=F59E0B&point=ffffff&area=true&hide_border=true" alt="Activity graph" />
 </p>
 
-## Selected Work
+## More Projects
 
 <table>
   <tr>
@@ -121,12 +135,6 @@ Recent merged PRs:
 
 - [skrun-dev/skrun#6](https://github.com/skrun-dev/skrun/pull/6)
   Added `--force` support across CLI, API, and tests.
-
-## Current Direction
-
-- building stronger public proof around engineering depth, not just side-project count
-- growing a portfolio around tooling, data workflows, and AI product systems
-- contributing to stronger OSS repos with real review, duplicate checks, and maintainer-requested follow-ups
 
 ## Contact
 
